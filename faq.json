@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hours",
+    "question": "Thư viện mở cửa lúc mấy giờ?",
+    "answer": "Thư viện mở từ 8 giờ đến 20 giờ, thứ Hai đến thứ Bảy.",
+    "alias": "Lịch đóng mở cửa"
+  },
+  {
+    "id": "sunday",
+    "question": "Chủ nhật thư viện có làm việc không?",
+    "answer": "Thư viện nghỉ Chủ nhật.",
+    "alias": "Lịch nghỉ Chủ nhật"
+  },
+  {
+    "id": "card",
+    "question": "Làm thẻ thư viện như thế nào?",
+    "answer": "Mang thẻ sinh viên tới quầy tầng 1 để đăng ký miễn phí.",
+    "alias": "Đăng ký thẻ mới"
+  },
+  {
+    "id": "lost",
+    "question": "Mất thẻ thư viện phải làm gì?",
+    "answer": "Báo quầy tầng 1 để khóa thẻ cũ và yêu cầu cấp lại.",
+    "alias": "Cấp lại thẻ thất lạc"
+  },
+  {
+    "id": "limit",
+    "question": "Được mượn tối đa bao nhiêu cuốn sách?",
+    "answer": "Mỗi bạn được giữ tối đa 5 cuốn cùng lúc.",
+    "alias": "Số lượng sách được mượn"
+  },
+  {
+    "id": "duration",
+    "question": "Thời hạn mượn sách là bao nhiêu ngày?",
+    "answer": "Bạn được mượn trong 14 ngày kể từ ngày nhận sách.",
+    "alias": "Giữ sách bao lâu"
+  },
+  {
+    "id": "renew",
+    "question": "Làm sao gia hạn sách đang mượn?",
+    "answer": "Chọn Gia hạn trong tài khoản trước hạn trả. Mỗi cuốn được gia hạn một lần thêm 7 ngày nếu chưa có người đặt.",
+    "alias": "Kéo dài hạn mượn"
+  },
+  {
+    "id": "fine",
+    "question": "Trả sách trễ hạn bị phạt bao nhiêu tiền?",
+    "answer": "Phí trả trễ là 2.000 đồng mỗi cuốn mỗi ngày.",
+    "alias": "Phí trả muộn"
+  },
+  {
+    "id": "return",
+    "question": "Trả sách ở đâu?",
+    "answer": "Trả tại quầy tầng 1 hoặc bỏ vào hộp trả sách cạnh cửa chính.",
+    "alias": "Hộp trả sách"
+  },
+  {
+    "id": "wifi",
+    "question": "Mật khẩu Wi-Fi là gì?",
+    "answer": "Chọn mạng Library và đăng nhập bằng tài khoản sinh viên.",
+    "alias": "Kết nối mạng không dây wifi"
+  },
+  {
+    "id": "print",
+    "question": "In tài liệu ở đâu và giá bao nhiêu?",
+    "answer": "Máy in ở tầng 2. Giá in đen trắng là 500 đồng mỗi mặt A4.",
+    "alias": "In đen trắng A4"
+  },
+  {
+    "id": "room",
+    "question": "Cách đặt phòng học nhóm?",
+    "answer": "Đặt phòng trên mục Học nhóm của cổng thư viện, tối đa 2 giờ mỗi lượt.",
+    "alias": "Đăng ký phòng nhóm"
+  },
+  {
+    "id": "food",
+    "question": "Có được mang đồ ăn vào thư viện không?",
+    "answer": "Chỉ mang nước có nắp vào phòng đọc. Dùng đồ ăn ở khu nghỉ tầng 1.",
+    "alias": "Ăn uống trong phòng đọc"
+  },
+  {
+    "id": "laptop",
+    "question": "Thư viện có cho mượn laptop không?",
+    "answer": "Mượn laptop tại quầy thiết bị tầng 2 và trả trước giờ đóng cửa.",
+    "alias": "Máy tính xách tay"
+  },
+  {
+    "id": "ebook",
+    "question": "Đọc sách điện tử ở đâu?",
+    "answer": "Đăng nhập cổng thư viện rồi mở mục Sách điện tử.",
+    "alias": "Ebook và sách online"
+  }
+]

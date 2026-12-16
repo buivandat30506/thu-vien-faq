@@ -1,0 +1,56 @@
+expected,query
+hours,Mấy giờ thư viện đóng cửa?
+hours,gio mo cua thu vien
+hours,Thư viện mở cửa từ khi nào?
+sunday,Chủ nhật có được vào học không?
+sunday,chu nhat co mo khong
+sunday,Ngày chủ nhật em đến được chứ?
+card,Đăng ký làm thẻ ở đâu?
+card,lam the thu vien
+card,Em muốn làm thẻ mới
+lost,Em làm mất thẻ rồi
+lost,bi mat the thi sao
+lost,Thẻ bị thất lạc thì xin cấp lại thế nào?
+limit,Một người được mượn mấy cuốn?
+limit,muon toi da bao nhieu sach
+limit,Số lượng sách được mượn cùng lúc?
+duration,Mượn sách được mấy ngày?
+duration,thoi han muon sach
+duration,Em có thể giữ sách trong bao lâu?
+renew,Gia hạn sách ở đâu?
+renew,gia han muon sach
+renew,Có thể kéo dài thời gian mượn không?
+fine,Nộp phạt khi trả muộn thế nào?
+fine,tra sach tre han
+fine,Quá hạn trả thì tính tiền ra sao?
+return,Chỗ trả sách nằm ở tầng nào?
+return,tra sach o dau
+return,Có hộp trả sách không?
+wifi,Kết nối wifi thế nào?
+wifi,mat khau wifi
+wifi,Ở đây có mạng không dây không?
+print,Giá in tài liệu A4?
+print,in tai lieu o dau
+print,Em muốn in đen trắng
+room,Em cần đặt chỗ học nhóm
+room,dat phong hoc nhom
+room,Phòng nhóm có cần đăng ký trước?
+food,Ăn uống được không?
+food,mang do an vao duoc khong
+food,Có thể đem bánh vào phòng đọc chứ?
+laptop,Làm sao mượn máy tính xách tay?
+laptop,muon laptop
+laptop,Tìm laptop để học tại chỗ
+ebook,Cách xem sách online?
+ebook,doc sach dien tu
+ebook,Thư viện có ebook không?
+unknown,Ngày mai có mưa không?
+unknown,Điểm thi môn toán
+unknown,Lịch xe buýt
+unknown,Chi phí ký túc xá
+unknown,Học phí học kỳ mới
+unknown,Quán cà phê gần đây
+unknown,Đặt vé máy bay
+unknown,Cách nấu phở
+unknown,Xin học bổng ở đâu?
+unknown,Đổi mật khẩu email
